@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T19:28+09:00",
+  "generatedAt": "2026-12-05T11:43+09:00",
   "sample": false,
-  "count": 85,
+  "count": 93,
   "items": [
     {
       "id": "seoul:[서울디자인재단] 2026 내일을 여는 디자인전: DDP NEXT DESIGN",
@@ -180,6 +180,22 @@
       "source": "서울"
     },
     {
+      "id": "seoul:위로가 필요한 우리들 - 이승화 개인전",
+      "title": "위로가 필요한 우리들 - 이승화 개인전",
+      "place": "갤러리 인덱스",
+      "area": "서울",
+      "sigungu": "종로구",
+      "genre": "전시/미술",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-07",
+      "thumbnail": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=47d016cc37d14469bdd4784192bb8416&thumb=Y",
+      "gpsX": "126.984430460968",
+      "gpsY": "37.5741966894963",
+      "url": "https://www.galleryindex.co.kr/Current",
+      "price": "무료",
+      "source": "서울"
+    },
+    {
       "id": "seoul:이미리 개인전 [찰나의 공명]",
       "title": "이미리 개인전 [찰나의 공명]",
       "place": "와이아트 갤러리",
@@ -224,6 +240,22 @@
       "gpsX": "126.972115894161",
       "gpsY": "37.5560581817344",
       "url": "https://unfoldx.org/about/",
+      "price": "무료",
+      "source": "서울"
+    },
+    {
+      "id": "seoul:이수 미뇽 미년 개인전 《가없는 가족》",
+      "title": "이수 미뇽 미년 개인전 《가없는 가족》",
+      "place": "OMG (서울시 용산구 대사관로12길 8)",
+      "area": "서울",
+      "sigungu": "용산구",
+      "genre": "전시/미술",
+      "startDate": "2026-11-27",
+      "endDate": "2026-12-10",
+      "thumbnail": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=ef69ede8210c4555bf32cf3b6d0a2e8b&thumb=Y",
+      "gpsX": "127.001288096524",
+      "gpsY": "37.5332386145003",
+      "url": "https://omg-kr.com/EnDrAgeless",
       "price": "무료",
       "source": "서울"
     },
@@ -580,6 +612,22 @@
       "source": "서울"
     },
     {
+      "id": "seoul:[구립증산도서관] 책 따라 걷는 도서관 - 12월 원화 전시 [크리스마스 선물]",
+      "title": "[구립증산도서관] 책 따라 걷는 도서관 - 12월 원화 전시 [크리스마스 선물]",
+      "place": "구립증산도서관 1층 로비 및 3층 어린이열람실",
+      "area": "서울",
+      "sigungu": "은평구",
+      "genre": "전시/미술",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-31",
+      "thumbnail": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=0a645122957543a6918e51421af40224&thumb=Y",
+      "gpsX": "126.907671330325",
+      "gpsY": "37.5828094398328",
+      "url": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=238718&manageCd=MB&searchTarget=&searchStatus=OPEN",
+      "price": "무료",
+      "source": "서울"
+    },
+    {
       "id": "seoul:[마포구립서강도서관] 4분기/어린이갤러리 [단어수집가]",
       "title": "[마포구립서강도서관] 4분기/어린이갤러리 [단어수집가]",
       "place": "마포구립서강도서관 4층 어린이자료실",
@@ -868,6 +916,22 @@
       "source": "서울"
     },
     {
+      "id": "seoul:2026 서울로미디어캔버스 네 번째 전시",
+      "title": "2026 서울로미디어캔버스 네 번째 전시",
+      "place": "서울로미디어캔버스(서울특별시 중구 만리재로 215, 우리은행 중림동지점)",
+      "area": "서울",
+      "sigungu": "중구",
+      "genre": "전시/미술",
+      "startDate": "2026-12-01",
+      "endDate": "2027-02-28",
+      "thumbnail": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=a9493d95f0ac49e2ae14b3f4bb71c9ef&thumb=Y",
+      "gpsX": "126.96821760617013",
+      "gpsY": "37.55659103776328",
+      "url": "https://news.seoul.go.kr/culture/archives/535092",
+      "price": "무료",
+      "source": "서울"
+    },
+    {
       "id": "seoul:[서울시립미술관 서소문본관] 요모조모 이슬기",
       "title": "[서울시립미술관 서소문본관] 요모조모 이슬기",
       "place": "서울시립미술관 서소문본관 1층 전시실",
@@ -980,6 +1044,38 @@
       "source": "서울"
     },
     {
+      "id": "seoul:2026 해치마당 미디어월 네 번째 전시 [빛으로 살아나는 풍경]",
+      "title": "2026 해치마당 미디어월 네 번째 전시 [빛으로 살아나는 풍경]",
+      "place": "해치마당 미디어월(지하철 5호선 광화문역 9번출구 경사로)",
+      "area": "서울",
+      "sigungu": "종로구",
+      "genre": "전시/미술",
+      "startDate": "2026-12-01",
+      "endDate": "2027-03-19",
+      "thumbnail": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=e6d2cc9336a24872bdbdc9e82a4143d4&thumb=Y",
+      "gpsX": "126.976787992565",
+      "gpsY": "37.5716228232824",
+      "url": "https://news.seoul.go.kr/culture/archives/535473",
+      "price": "무료",
+      "source": "서울"
+    },
+    {
+      "id": "seoul:2026 아뜰리에 광화 네 번째 전시 [스미는 빛]",
+      "title": "2026 아뜰리에 광화 네 번째 전시 [스미는 빛]",
+      "place": "세종문화회관 외벽 미디어파사드",
+      "area": "서울",
+      "sigungu": "종로구",
+      "genre": "전시/미술",
+      "startDate": "2026-12-01",
+      "endDate": "2027-03-19",
+      "thumbnail": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=644f991bb93a44bd9968c4f717bf3a9b&thumb=Y",
+      "gpsX": "126.97577534746529",
+      "gpsY": "37.57260128068914",
+      "url": "https://news.seoul.go.kr/culture/archives/535498?listPage=1",
+      "price": "무료",
+      "source": "서울"
+    },
+    {
       "id": "seoul:[서울시립 사진미술관] 확산의 물결",
       "title": "[서울시립 사진미술관] 확산의 물결",
       "place": "서울시립 사진미술관 2층",
@@ -1076,6 +1172,22 @@
       "source": "서울"
     },
     {
+      "id": "seoul:순환의 형태: 자원순환 과정",
+      "title": "순환의 형태: 자원순환 과정",
+      "place": "서울새활용플라자 1층 새활용전시장",
+      "area": "서울",
+      "sigungu": "성동구",
+      "genre": "전시/미술",
+      "startDate": "2026-11-02",
+      "endDate": "2027-04-17",
+      "thumbnail": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=d86a397f6daa467aa6a4b5dd4928259a&thumb=Y",
+      "gpsX": "127.057851176035",
+      "gpsY": "37.5586850612677",
+      "url": "https://seoulup.or.kr/display/detail.do?type=Project_Past&BBS_ID=8856",
+      "price": "무료",
+      "source": "서울"
+    },
+    {
       "id": "321034",
       "title": "선유담담 : 선유도의 시간 속 풍경을 담다",
       "place": "여의도 한강공원",
@@ -1104,6 +1216,22 @@
       "gpsX": "126.901819342041",
       "gpsY": "37.5423832345578",
       "url": "https://news.seoul.go.kr/culture/archives/527746",
+      "price": "무료",
+      "source": "서울"
+    },
+    {
+      "id": "seoul:[서울새활용플라자] 새활용 PICK 고능소비 팝업 X 모레상점",
+      "title": "[서울새활용플라자] 새활용 PICK 고능소비 팝업 X 모레상점",
+      "place": "서울새활용플라자 1층 로비",
+      "area": "서울",
+      "sigungu": "성동구",
+      "genre": "전시/미술",
+      "startDate": "2026-10-27",
+      "endDate": "2027-04-23",
+      "thumbnail": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=0e7c54ce94f64a459a320655f45cf1ee&thumb=Y",
+      "gpsX": "127.057851176035",
+      "gpsY": "37.5586850612677",
+      "url": "https://seoulup.or.kr/display/detail.do?type=Project_Past&BBS_ID=8907",
       "price": "무료",
       "source": "서울"
     },
@@ -1188,22 +1316,6 @@
       "source": "서울"
     },
     {
-      "id": "seoul:[소마미술관] 국립현대미술관미술은행 소장품기획전 《군락: 여섯 개의 뜰》",
-      "title": "[소마미술관] 국립현대미술관미술은행 소장품기획전 《군락: 여섯 개의 뜰》",
-      "place": "소마미술관 2관 기획전시실",
-      "area": "서울",
-      "sigungu": "송파구",
-      "genre": "전시/미술",
-      "startDate": "2026-10-09",
-      "endDate": "2027-05-30",
-      "thumbnail": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=5b75eb5a5d864fbeb0319b68bf2c9c20&thumb=Y",
-      "gpsX": "127.118166964751",
-      "gpsY": "37.516920655117",
-      "url": "https://soma.kspo.or.kr/dspy/display/240",
-      "price": "유료",
-      "source": "서울"
-    },
-    {
       "id": "seoul:군락: 여섯 개의 뜰 Cluster: Six Scenes",
       "title": "군락: 여섯 개의 뜰 Cluster: Six Scenes",
       "place": "소마미술관",
@@ -1216,6 +1328,22 @@
       "gpsX": "127.118166964751",
       "gpsY": "37.516920655117",
       "url": "https://archivist.kr/exi?m=gov&i=1793311494",
+      "price": "유료",
+      "source": "서울"
+    },
+    {
+      "id": "seoul:[소마미술관] 국립현대미술관미술은행 소장품기획전 《군락: 여섯 개의 뜰》",
+      "title": "[소마미술관] 국립현대미술관미술은행 소장품기획전 《군락: 여섯 개의 뜰》",
+      "place": "소마미술관 2관 기획전시실",
+      "area": "서울",
+      "sigungu": "송파구",
+      "genre": "전시/미술",
+      "startDate": "2026-10-09",
+      "endDate": "2027-05-30",
+      "thumbnail": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=5b75eb5a5d864fbeb0319b68bf2c9c20&thumb=Y",
+      "gpsX": "127.118166964751",
+      "gpsY": "37.516920655117",
+      "url": "https://soma.kspo.or.kr/dspy/display/240",
       "price": "유료",
       "source": "서울"
     },
