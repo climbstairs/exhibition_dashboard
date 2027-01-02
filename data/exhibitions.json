@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T10:44+09:00",
+  "generatedAt": "2027-01-02T10:45+09:00",
   "sample": false,
   "count": 94,
   "items": [
@@ -676,22 +676,6 @@
       "source": "서울"
     },
     {
-      "id": "seoul:[서울식물원] 정원지원실 기획전 「초록, 속」 12월 [베란다 캠핑]",
-      "title": "[서울식물원] 정원지원실 기획전 「초록, 속」 12월 [베란다 캠핑]",
-      "place": "서울식물원 식물문화센터 1층 정원지원실 (온실 출구 맞은편)",
-      "area": "서울",
-      "sigungu": "강서구",
-      "genre": "전시/미술",
-      "startDate": "2026-12-01",
-      "endDate": "2027-02-28",
-      "thumbnail": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=589796c9f92f4a62a4027555f6e75dd3&thumb=Y",
-      "gpsX": "126.83500723721524",
-      "gpsY": "37.569657094189104",
-      "url": "https://botanicpark.seoul.go.kr/front/board/newsView.do?sn=21161&searchCondition=&searchKeyword=&pageIndex=1",
-      "price": "유료",
-      "source": "서울"
-    },
-    {
       "id": "seoul:2026 서울로미디어캔버스 네 번째 전시",
       "title": "2026 서울로미디어캔버스 네 번째 전시",
       "place": "서울로미디어캔버스(서울특별시 중구 만리재로 215, 우리은행 중림동지점)",
@@ -705,6 +689,22 @@
       "gpsY": "37.55659103776328",
       "url": "https://news.seoul.go.kr/culture/archives/535092",
       "price": "무료",
+      "source": "서울"
+    },
+    {
+      "id": "seoul:[서울식물원] 정원지원실 기획전 「초록, 속」 12월 [베란다 캠핑]",
+      "title": "[서울식물원] 정원지원실 기획전 「초록, 속」 12월 [베란다 캠핑]",
+      "place": "서울식물원 식물문화센터 1층 정원지원실 (온실 출구 맞은편)",
+      "area": "서울",
+      "sigungu": "강서구",
+      "genre": "전시/미술",
+      "startDate": "2026-12-01",
+      "endDate": "2027-02-28",
+      "thumbnail": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=589796c9f92f4a62a4027555f6e75dd3&thumb=Y",
+      "gpsX": "126.83500723721524",
+      "gpsY": "37.569657094189104",
+      "url": "https://botanicpark.seoul.go.kr/front/board/newsView.do?sn=21161&searchCondition=&searchKeyword=&pageIndex=1",
+      "price": "유료",
       "source": "서울"
     },
     {
@@ -916,22 +916,6 @@
       "source": "서울"
     },
     {
-      "id": "seoul:[청계천박물관] 도시의 경계, 중랑천",
-      "title": "[청계천박물관] 도시의 경계, 중랑천",
-      "place": "청계천박물관 기획전시실",
-      "area": "서울",
-      "sigungu": "성동구",
-      "genre": "전시/미술",
-      "startDate": "2026-11-17",
-      "endDate": "2027-03-28",
-      "thumbnail": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=e96dc05c1f0743608cb18f5b7d23d6ff&thumb=Y",
-      "gpsX": "127.03504316401",
-      "gpsY": "37.5712661734969",
-      "url": "https://museum.seoul.go.kr/cgcm/board/NR_boardView.do?bbsCd=1002&seq=20261102161113083",
-      "price": "무료",
-      "source": "서울"
-    },
-    {
       "id": "seoul:[서울역사박물관] 다시 모은 조각들, 인사동의 시간",
       "title": "[서울역사박물관] 다시 모은 조각들, 인사동의 시간",
       "place": "인사도시유적전시관 기획전시실",
@@ -944,6 +928,22 @@
       "gpsX": "126.986198735519",
       "gpsY": "37.5707849313822",
       "url": "https://museum.seoul.go.kr/www/board/NR_boardView.do?sortName=&q_listType=THUMBNAIL&searchVal=&bbsCd=1002&endDt=&searchKey=TITLE___1002&sso=ok&regPwd=N&museumCd=&pageType=&sortOrder=&q_exhSttus=next&startDt=&currentPage=&seq=20261106093257087&ctgCd=&showSummaryYn=N",
+      "price": "무료",
+      "source": "서울"
+    },
+    {
+      "id": "seoul:[청계천박물관] 도시의 경계, 중랑천",
+      "title": "[청계천박물관] 도시의 경계, 중랑천",
+      "place": "청계천박물관 기획전시실",
+      "area": "서울",
+      "sigungu": "성동구",
+      "genre": "전시/미술",
+      "startDate": "2026-11-17",
+      "endDate": "2027-03-28",
+      "thumbnail": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=e96dc05c1f0743608cb18f5b7d23d6ff&thumb=Y",
+      "gpsX": "127.03504316401",
+      "gpsY": "37.5712661734969",
+      "url": "https://museum.seoul.go.kr/cgcm/board/NR_boardView.do?bbsCd=1002&seq=20261102161113083",
       "price": "무료",
       "source": "서울"
     },
@@ -1044,22 +1044,6 @@
       "source": "문화포털"
     },
     {
-      "id": "seoul:[충무아트센터] 에베레스트:최초의 등정 1953",
-      "title": "[충무아트센터] 에베레스트:최초의 등정 1953",
-      "place": "충무아트센터 갤러리",
-      "area": "서울",
-      "sigungu": "중구",
-      "genre": "전시/미술",
-      "startDate": "2026-12-18",
-      "endDate": "2027-04-11",
-      "thumbnail": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=756a13f0127048aea4cb3b072099432f&thumb=Y",
-      "gpsX": "127.014790889728",
-      "gpsY": "37.5659409687669",
-      "url": "https://www.caci.or.kr/product/ko/performance/2562",
-      "price": "유료",
-      "source": "서울"
-    },
-    {
       "id": "seoul:[충무아트센터] 타이타닉 : 100년의 침묵을 깨우다",
       "title": "[충무아트센터] 타이타닉 : 100년의 침묵을 깨우다",
       "place": "충무아트센터 갤러리",
@@ -1072,6 +1056,22 @@
       "gpsX": "127.014790889728",
       "gpsY": "37.5659409687669",
       "url": "https://www.caci.or.kr/product/performance/2561",
+      "price": "유료",
+      "source": "서울"
+    },
+    {
+      "id": "seoul:[충무아트센터] 에베레스트:최초의 등정 1953",
+      "title": "[충무아트센터] 에베레스트:최초의 등정 1953",
+      "place": "충무아트센터 갤러리",
+      "area": "서울",
+      "sigungu": "중구",
+      "genre": "전시/미술",
+      "startDate": "2026-12-18",
+      "endDate": "2027-04-11",
+      "thumbnail": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=756a13f0127048aea4cb3b072099432f&thumb=Y",
+      "gpsX": "127.014790889728",
+      "gpsY": "37.5659409687669",
+      "url": "https://www.caci.or.kr/product/ko/performance/2562",
       "price": "유료",
       "source": "서울"
     },
@@ -1300,22 +1300,6 @@
       "source": "서울"
     },
     {
-      "id": "seoul:군락: 여섯 개의 뜰 Cluster: Six Scenes",
-      "title": "군락: 여섯 개의 뜰 Cluster: Six Scenes",
-      "place": "소마미술관",
-      "area": "서울",
-      "sigungu": "송파구",
-      "genre": "전시/미술",
-      "startDate": "2026-10-09",
-      "endDate": "2027-05-30",
-      "thumbnail": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=46c0302026f341548529839e511bd2be&thumb=Y",
-      "gpsX": "127.118166964751",
-      "gpsY": "37.516920655117",
-      "url": "https://archivist.kr/exi?m=gov&i=1793311494",
-      "price": "유료",
-      "source": "서울"
-    },
-    {
       "id": "seoul:[소마미술관] 국립현대미술관미술은행 소장품기획전 《군락: 여섯 개의 뜰》",
       "title": "[소마미술관] 국립현대미술관미술은행 소장품기획전 《군락: 여섯 개의 뜰》",
       "place": "소마미술관 2관 기획전시실",
@@ -1328,6 +1312,22 @@
       "gpsX": "127.118166964751",
       "gpsY": "37.516920655117",
       "url": "https://soma.kspo.or.kr/dspy/display/240",
+      "price": "유료",
+      "source": "서울"
+    },
+    {
+      "id": "seoul:군락: 여섯 개의 뜰 Cluster: Six Scenes",
+      "title": "군락: 여섯 개의 뜰 Cluster: Six Scenes",
+      "place": "소마미술관",
+      "area": "서울",
+      "sigungu": "송파구",
+      "genre": "전시/미술",
+      "startDate": "2026-10-09",
+      "endDate": "2027-05-30",
+      "thumbnail": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=46c0302026f341548529839e511bd2be&thumb=Y",
+      "gpsX": "127.118166964751",
+      "gpsY": "37.516920655117",
+      "url": "https://archivist.kr/exi?m=gov&i=1793311494",
       "price": "유료",
       "source": "서울"
     },
